@@ -32,7 +32,7 @@
 [pidtuner]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/PIDTuner
 [jetio]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Jetson-IO
 [drivet]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/DriveTrain-Subsystem
-[fxw]: https://github.com/
+[fxw]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/TalonFXW
 [wirePrin]: x
 [frcsys]: frcsys
 [senstype]: x
