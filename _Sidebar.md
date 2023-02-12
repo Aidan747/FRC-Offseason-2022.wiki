@@ -11,8 +11,6 @@
 
 ## Programming Advanced
 - [ ] [**TalonFXW**][fxw]
-- [ ] [**CameraNetworkTables**][cams]
-- [ ] [**Jetson I/O**][jetio]
 - [x] [**PIDTuner**][pidtuner]
 
 ## Electronics
@@ -28,9 +26,7 @@
 [bdown]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Code-Breakdown
 [dvcupd]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Updating-devices
 [bffs]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Tools
-[cams]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/CameraNetworkTables
 [pidtuner]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/PIDTuner
-[jetio]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/Jetson-IO
 [drivet]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/DriveTrain-Subsystem
 [fxw]: https://github.com/Aidan747/FRC-Offseason-2022/wiki/TalonFXW
 [wirePrin]: x
